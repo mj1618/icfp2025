@@ -6,12 +6,14 @@ import {
   CompleteConnection,
   PartialConnection,
   Room,
+  RoomBit,
   RoomObj,
   UnfoundConnection,
 } from "../types";
 import {
   deepEquals,
   printRoom,
+  printWalkBits,
   random,
   range,
   StringifiedKeySet,
@@ -22,7 +24,7 @@ let roomSize: number = -1;
 
 let startingRoomDefiningConns: BitConnection[] = [];
 
-const bitsRange = () => range(0, roomSize - 1);
+const bitsRange = () => range(0, 3);
 const doorsRange = () => range(0, 5);
 const roomsRange = () => range(0, roomSize - 1);
 
@@ -35,7 +37,7 @@ let allCombined = new StringifiedKeySet<BitConnection[][]>();
 
 const rooms: RoomObj[] = [];
 
-const seeds = new Array(31 * 18).fill(0).map(() => random(100, 1000000));
+const seeds = new Array(31 * 18).fill(0).map(() => random(0, 1000000));
 
 const generateExtra = (n: number) => {
   return range(0, Math.min(n, 30))
@@ -126,13 +128,37 @@ export const bitConnectionsToSet = (bitConnections: BitConnection[]) => {
   return x;
 };
 
+const rotateArray = (arr: number[], n: number) => {
+  return arr.map((x, i) => arr[(i + n) % arr.length]);
+};
+
+// const loadUniqueWalks = async () => {
+//   let uniqueWalks = [];
+//   for (let i = 0; i < 100; i++) {
+//     uniqueWalks.push(
+//       rotateArray(
+//         range(0, 18 * roomSize - 1).map((x) => x % 6),
+//         i
+//       )
+//     );
+//   }
+//   const combined = await exploreWalks(uniqueWalks.map((w) => w.join("")));
+//   return uniqueWalks.map((w, i) => ({
+//     walk: w.join(""),
+//     combined: combined[i],
+//   }));
+// };
+
 const loadUniqueWalks = async () => {
   let uniqueWalks = [];
-  for (let i = 0; i < 1000; i++) {
-    uniqueWalks.push(i.toString(6));
+  for (let i = 0; i < 20; i++) {
+    uniqueWalks.push(range(0, 18 * roomSize - 1).map((x) => random(0, 5)));
   }
-  const combined = await exploreWalks(uniqueWalks);
-  return uniqueWalks.map((w, i) => ({ walk: w, combined: combined[i] }));
+  const combined = await exploreWalks(uniqueWalks.map((w) => w.join("")));
+  return uniqueWalks.map((w, i) => ({
+    walk: w.join(""),
+    combined: combined[i],
+  }));
 };
 
 export const main = async () => {
@@ -149,11 +175,293 @@ export const main = async () => {
 
   let loadedWalks: { walk: string; combined: BitConnection[] }[] = [];
 
-  while (rooms.length < roomSize) {
-    console.log("rooms.length", rooms.length);
-    if (loadedWalks.length === 0) {
-      loadedWalks = await loadUniqueWalks();
+  loadedWalks = await loadUniqueWalks();
+
+  let roomPossibilities: {
+    bits: RoomBit;
+    walk: string;
+    postCombined: BitConnection[];
+  }[] = [];
+
+  for (const loaded of loadedWalks) {
+    for (let i = 1; i < Math.round(loaded.combined.length / 2); i++) {
+      roomPossibilities.push({
+        bits: loaded.combined[i].fromBits,
+        walk: loaded.walk.slice(0, i),
+        postCombined: loaded.combined.slice(i),
+      });
     }
+  }
+
+  // for (const room of roomPossibilities) {
+  //   const combined = await exploreWalks([room.walk]);
+  //   console.log("room", room.walk, "combined", combined);
+  //   assert(combined[0].length === room.walk.length, "invalid walk length");
+  //   assert(
+  //     combined[0][combined[0].length - 1].toBits === room.bits,
+  //     "invalid bits"
+  //   );
+  // }
+
+  // process.exit(0);
+
+  let allDivergent: {
+    bits: RoomBit;
+    divergent: {
+      bits: RoomBit;
+      walk: string;
+      postCombined: BitConnection[];
+    }[];
+  }[] = [];
+
+  let roomsCount = 0;
+  for (const bits of bitsRange()) {
+    const roomPossibilitiesForBits = roomPossibilities.filter(
+      (p) => p.bits === bits
+    );
+    let count = 0;
+
+    for (let j = 0; j < roomPossibilitiesForBits.length; j++) {
+      const dRow: {
+        bits: RoomBit;
+        walk: string;
+        postCombined: BitConnection[];
+      }[] = [roomPossibilitiesForBits[j]];
+      for (let i = 0; i < roomPossibilitiesForBits.length; i++) {
+        if (i === j) {
+          continue;
+        }
+        if (
+          dRow.every((test) =>
+            pathsDiverge(
+              roomPossibilitiesForBits[i].postCombined,
+              test.postCombined
+            )
+          )
+        ) {
+          dRow.push(roomPossibilitiesForBits[i]);
+        }
+      }
+      // count = Math.max(count, divergent.length);
+      if (dRow.length > count) {
+        count = dRow.length;
+        allDivergent = allDivergent.filter((d) => d.bits !== bits);
+        allDivergent.push({
+          bits,
+          divergent: dRow,
+        });
+      }
+    }
+
+    roomsCount += count;
+  }
+
+  console.log("found n rooms", roomsCount);
+
+  console.log(JSON.stringify(allDivergent, null, 2));
+
+  let room = 0;
+  let rooms = [] as any;
+  for (const bits of bitsRange()) {
+    const d = allDivergent.find((d) => d.bits === bits)!;
+
+    for (let dI = 0; dI < d.divergent.length; dI++) {
+      const divergent = d.divergent[dI];
+      const pathIdentifier = firstDiverge(
+        divergent.postCombined,
+        d.divergent.filter((x, i) => i !== dI).map((x) => x.postCombined)
+      );
+
+      rooms.push({
+        room,
+        bits,
+        pathIdentifier,
+        isStartingRoom: false,
+        connections: [] as any[],
+        // postCombined: printWalkBits(divergent.postCombined.slice(0, 10)),
+        // pathIdentifierStr: printWalkBits(pathIdentifier),
+        // pathIdentifierWalk: pathIdentifier.map((x) => x.door).join(""),
+        getToRoomWalk: divergent.walk + "",
+      });
+
+      // testing
+      // const combined = await exploreWalks([divergent.walk]);
+
+      // assert(
+      //   combined[0].length === divergent.walk.length,
+      //   "invalid walk length"
+      // );
+      // assert(
+      //   combined[0][divergent.walk.length - 1].toBits === bits,
+      //   "invalid bits"
+      // );
+
+      room++;
+    }
+  }
+
+  // console.log(JSON.stringify(rooms, null, 2));
+  // console.log(rooms.length);
+
+  // for (const room of rooms) {
+  //   const combined = await exploreWalks([room.getToRoomWalk]);
+  //   assert(
+  //     combined[0].length === room.getToRoomWalk.length,
+  //     "invalid walk length"
+  //   );
+  //   assert(
+  //     combined[0][combined[0].length - 1].toBits === room.bits,
+  //     "invalid bits"
+  //   );
+  // }
+
+  // process.exit(0);
+  if (rooms.length !== roomSize) {
+    throw new Error("invalid room size");
+  }
+
+  const randWalk = range(0, 150)
+    .map((_, i) => (seeds[i] % 6).toString())
+    .join("");
+
+  let walks = [] as any[];
+
+  for (const room of rooms) {
+    console.log(
+      "rand walk for room",
+      room.room,
+      room.getToRoomWalk + " " + randWalk
+    );
+    walks.push(room.getToRoomWalk + randWalk);
+  }
+
+  const combined = await exploreWalks(walks);
+
+  for (const roomI of roomsRange()) {
+    const room = rooms[roomI];
+    room.definingWalk = combined[roomI].slice(room.getToRoomWalk.length);
+
+    console.log(
+      "room",
+      room.room,
+      "bits",
+      room.bits,
+      "definingWalk",
+      printWalkBits(room.definingWalk)
+    );
+  }
+
+  for (let i = 0; i < rooms.length; i++) {
+    for (let j = i + 1; j < rooms.length; j++) {
+      if (walksAlign(rooms[i].definingWalk, rooms[j].definingWalk)) {
+        console.log("rooms", rooms[i].room, rooms[j].room);
+        throw new Error("rooms have same defining walk");
+      }
+    }
+  }
+
+  let calcDoorWalks = [] as any[];
+
+  for (const roomI of roomsRange()) {
+    const room = rooms[roomI];
+    for (const door of doorsRange()) {
+      calcDoorWalks.push(room.getToRoomWalk + door.toString() + randWalk);
+    }
+  }
+  const calcDoorCombined = await exploreWalks(calcDoorWalks);
+
+  let combI = 0;
+  for (const roomI of roomsRange()) {
+    const room = rooms[roomI];
+    for (const door of doorsRange()) {
+      const comb = calcDoorCombined[combI++];
+      // const comb = (
+      //   await exploreWalks([room.getToRoomWalk + door.toString() + randWalk])
+      // )[0];
+      assert(
+        comb.length === room.getToRoomWalk.length + 1 + randWalk.length,
+        "invalid walk length"
+      );
+      assert(
+        comb[room.getToRoomWalk.length - 1].toBits === room.bits,
+        "invalid bits"
+      );
+      const destRooms = rooms.filter(
+        (r: any) =>
+          r.bits === comb[room.getToRoomWalk.length + 1].fromBits &&
+          walksAlign(r.definingWalk, comb.slice(room.getToRoomWalk.length + 1))
+      );
+      if (destRooms.length === 0) {
+        console.log("couldn't find dest room", {
+          room,
+          door,
+          comb: printWalkBits(comb),
+        });
+        throw new Error("couldn't find dest room");
+      }
+
+      if (destRooms.length > 1) {
+        console.log("multiple dest rooms", {
+          room,
+          door,
+          comb: printWalkBits(comb),
+          destRooms: destRooms.map((r: any) => r.room),
+        });
+        throw new Error("multiple dest rooms");
+      }
+      const destRoom = destRooms[0];
+      if (destRoom) {
+        connections.add({
+          from: room.room,
+          door,
+          to: destRoom.room,
+        });
+
+        room.connections.push({
+          from: room.room,
+          door,
+          to: destRoom.room,
+        });
+      } else {
+        console.log(
+          JSON.stringify(
+            rooms.map((r: any) => ({
+              room: r.room,
+              bits: r.bits,
+              definingWalk: printWalkBits(r.definingWalk),
+              getToRoomWalk: r.getToRoomWalk,
+            })),
+            null,
+            2
+          )
+        );
+        console.log("roomI", roomI);
+        console.log("door", door);
+        console.log(printWalkBits(comb));
+        console.log(randWalk);
+        throw new Error("couldn't find dest room");
+      }
+    }
+  }
+
+  const startingRoomWalkComb = (await exploreWalks([randWalk]))[0];
+  const startingRoom = rooms.find(
+    (r: any) =>
+      r.bits === startingRoomWalkComb[0].fromBits &&
+      walksAlign(r.definingWalk, startingRoomWalkComb)
+  );
+  if (!startingRoom) {
+    console.log(printWalkBits(startingRoomWalkComb));
+    throw new Error("couldn't find starting room");
+  }
+
+  startingRoom.isStartingRoom = true;
+
+  await completeAfterFindingAllConnections(rooms);
+
+  process.exit(0);
+
+  while (rooms.length < roomSize) {
     const { walk, combined } = loadedWalks.shift()!;
     await calcRoom(walk, combined);
   }
@@ -223,14 +531,60 @@ export const main = async () => {
   await completeAfterFindingAllConnections();
 };
 
-const completeAfterFindingAllConnections = async () => {
+const firstDiverge = (a: BitConnection[], lsOrig: BitConnection[][]) => {
+  let ls = [...lsOrig];
+  for (let i = 0; i < a.length; i++) {
+    assert(
+      ls.every((x) => i < x.length),
+      "invalid firstDiverge index"
+    );
+    ls = ls.filter((x) => x[i].toBits === a[i].toBits);
+    if (ls.length === 0) {
+      return a.slice(0, i + 1);
+    }
+  }
+  throw Error("diverge not found");
+};
+
+const pathsDiverge = (a: BitConnection[], b: BitConnection[]) => {
+  if (a.length === 0 || b.length === 0) {
+    return false;
+  }
+  assert(a[0].fromBits === b[0].fromBits, "starting bits differ");
+  for (let i = 0; i < Math.min(a.length, b.length); i++) {
+    if (a[i].door !== b[i].door) {
+      return false;
+    }
+    // assert(a[i].fromBits !== b[i].fromBits, "bits differ");
+    if (a[i].toBits !== b[i].toBits) {
+      return true;
+    }
+  }
+  return false;
+};
+
+const arePathsEqual = (a: BitConnection[], b: BitConnection[]) => {
+  for (let i = 0; i < Math.min(a.length, b.length); i++) {
+    if (deepEquals(a[i], b[i])) {
+      continue;
+    } else {
+      return false;
+    }
+  }
+  return true;
+};
+
+const completeAfterFindingAllConnections = async (rooms: any[]) => {
   resultSet = new StringifiedKeySet<CompleteConnection>();
   allResultSet = new StringifiedKeySet<CompleteConnection>();
-  const connections = new StringifiedKeySet<PartialConnection>();
+  // const connections = new StringifiedKeySet<PartialConnection>();
 
-  for (const conn of rooms.flatMap((r) => r.connections ?? [])) {
-    connections.add(conn);
-  }
+  // for (const conn of rooms.flatMap((r) => r.connections ?? [])) {
+  //   connections.add(conn);
+  // }
+
+  console.log("nc", connections.size());
+  console.log(JSON.stringify(connections.values(), null, 2));
 
   calc(false);
   let unfound = calc(true);
@@ -239,14 +593,12 @@ const completeAfterFindingAllConnections = async () => {
     console.log("unfound is zero");
   } else {
     // console.log("unfound", unfound);
-    console.log(
-      "couldn't finish calculation, not enough connections",
-      JSON.stringify(allConnections.values(), null, 2)
-    );
-    console.log(
-      "couldn't finish calculation, not enough connections",
-      JSON.stringify(unfound.values(), null, 2)
-    );
+    console.log("couldn't finish calculation, not enough connections", {
+      unfound: unfound,
+      resultSet: resultSet.size(),
+      allResultSet,
+      allConnections,
+    });
     return;
   }
 

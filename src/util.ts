@@ -117,8 +117,8 @@ export const printWalkBits = (walkBits: BitConnection[]) => {
   for (const conn of walkBits) {
     x.push(`${conn.fromBits}[${conn.door}] -> ${conn.toBits}`);
   }
-  console.log(x.join("\n"));
-  return x.join(`\n`);
+  // console.log(x.join("\n"));
+  return x.join(`, `);
 };
 
 export const reverseString = (str: string) => {
