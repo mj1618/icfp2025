@@ -44,6 +44,8 @@ export const exploreWalks = async (walks: string[]) => {
     plans: walks,
   });
 
+  console.log(JSON.stringify(plans, null, 2));
+
   const combined: {
     fromBits: RoomBit;
     door: RoomBit;
@@ -83,6 +85,7 @@ export const explore = async ({ plans }: { plans: string[] }) => {
   const json = await response.json();
   myCount += 1 + plans.length;
   console.log("query", myCount, json.queryCount);
+  console.log(JSON.stringify(json, null, 2));
   return json as Promise<{
     error: string | null;
     results: number[][];

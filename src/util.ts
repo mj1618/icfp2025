@@ -82,6 +82,15 @@ export const range = (
   );
 };
 
+export const walksAlign = <T>(a: T[], b: T[]) => {
+  for (let i = 0; i < Math.min(a.length, b.length); i++) {
+    if (!deepEquals(a[i], b[i])) {
+      return false;
+    }
+  }
+  return true;
+};
+
 export const printRoom = (room: RoomObj) => {
   console.log();
   console.log("--------------------------------");

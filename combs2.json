@@ -1,0 +1,7821 @@
+[
+  [
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 5,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 5,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 5,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 5,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 5,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    }
+  ],
+  [
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 1,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 4,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 4,
+      "toBits": 2
+    },
+    {
+      "fromBits": 2,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 3,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 0,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 4,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 3,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 1,
+      "toBits": 0
+    },
+    {
+      "fromBits": 0,
+      "door": 2,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 1,
+      "toBits": 3
+    },
+    {
+      "fromBits": 3,
+      "door": 5,
+      "toBits": 1
+    },
+    {
+      "fromBits": 1,
+      "door": 0,
+      "toBits": 3
+    }
+  ]
+]
