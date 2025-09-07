@@ -43,11 +43,11 @@ const generateExtra = (n: number) => {
     .join("");
 };
 
-const calcRoom = async (currWalk: string) => {
+const calcRoom = async (currWalk: string, loadedWalk: BitConnection[]) => {
   let currRoomBits =
     currWalk.length === 0
       ? (await exploreWalks(["0"]))[0][0].fromBits
-      : (await exploreWalks([currWalk]))[0][currWalk.length - 1].toBits;
+      : loadedWalk[currWalk.length - 1].toBits;
 
   const maxWalk = roomSize * 18;
   let uniqueWalks = [];
@@ -126,6 +126,15 @@ export const bitConnectionsToSet = (bitConnections: BitConnection[]) => {
   return x;
 };
 
+const loadUniqueWalks = async () => {
+  let uniqueWalks = [];
+  for (let i = 0; i < 1000; i++) {
+    uniqueWalks.push(i.toString(6));
+  }
+  const combined = await exploreWalks(uniqueWalks);
+  return uniqueWalks.map((w, i) => ({ walk: w, combined: combined[i] }));
+};
+
 export const main = async () => {
   const problem = process.argv[2];
   await select({ problem });
@@ -136,19 +145,17 @@ export const main = async () => {
 
   roomSize = roomSizes[problem] as number;
 
-  let q: { walk: BitConnection[] }[] = [
-    {
-      walk: [],
-    },
-  ];
+  await calcRoom("", []);
 
-  await calcRoom("");
+  let loadedWalks: { walk: string; combined: BitConnection[] }[] = [];
 
-  let walkCount = 0;
   while (rooms.length < roomSize) {
     console.log("rooms.length", rooms.length);
-    await calcRoom(walkCount.toString(6));
-    walkCount++;
+    if (loadedWalks.length === 0) {
+      loadedWalks = await loadUniqueWalks();
+    }
+    const { walk, combined } = loadedWalks.shift()!;
+    await calcRoom(walk, combined);
   }
 
   // rooms.map(printRoom);
@@ -160,9 +167,13 @@ export const main = async () => {
 
       const lastBits = (await exploreWalks([walk]))[0][walk.length - 1].toBits;
 
-      const combined = await exploreWalks([
-        walk + "5" + generateExtra(maxWalk - walk.length - 1),
-      ]);
+      let uniqueWalks = [];
+      for (const i of doorsRange()) {
+        uniqueWalks.push(
+          walk + i.toString() + generateExtra(maxWalk - walk.length - 1)
+        );
+      }
+      const combined = await exploreWalks(uniqueWalks);
 
       const nextRoom = rooms.find(
         (r) =>
