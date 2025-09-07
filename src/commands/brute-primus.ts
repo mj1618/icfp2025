@@ -1,182 +1,284 @@
+import assert from "assert";
 import fs from "fs";
 import { explore, guess, select } from "../api";
-import { random, StringifiedKeySet } from "../util";
+import {
+  deepEquals,
+  random,
+  range,
+  StringifiedKeySet,
+  throwError,
+} from "../util";
 
-type RoomIndex = number;
-type RoomBits = number;
+type Room = number;
+type RoomBit = number;
 type Door = number;
 
 type UnfoundConnection = {
   type: "missing" | "unmatched";
-  fromBits: RoomBits;
+  from: Room;
   door: Door;
 };
 
-type PartialConnection = {
-  fromBits: RoomBits;
+type BitConnection = {
+  fromBits: RoomBit;
   door: Door;
-  toBits: RoomBits;
+  toBits: RoomBit;
+};
+
+type PartialConnection = {
+  from: Room;
+  door: Door;
+  to: Room;
 };
 
 type CompleteConnection = {
   from: {
-    room: RoomIndex;
+    room: Room;
     door: Door;
   };
   to: {
-    room: RoomIndex;
+    room: Room;
     door: Door;
   };
 };
 
+let roomSize: number = -1;
+
+let startingRoomDefiningConns: BitConnection[] = [];
+
+const bitsRange = () => range(0, Math.min(4, roomSize) - 1);
+const doorsRange = () => range(0, 5);
+const roomsRange = () => range(0, roomSize - 1);
+
+let bitConnections = new StringifiedKeySet<BitConnection>();
 let connections = new StringifiedKeySet<PartialConnection>();
 let allConnections = new StringifiedKeySet<PartialConnection>();
 
 let resultSet = new StringifiedKeySet<CompleteConnection>();
 let allResultSet = new StringifiedKeySet<CompleteConnection>();
 
-const hasConnection = (roomBits: RoomBits, door: Door) => {
-  return allConnections
-    .values()
-    .some((c) => c.fromBits === roomBits && c.door === door);
-};
+let allCombined: BitConnection[][] = [];
 
-const getConnection = (roomBits: RoomBits, door: Door) => {
-  return allConnections
-    .values()
-    .find((c) => c.fromBits === roomBits && c.door === door);
-};
-
-const getResult = (roomBits: RoomBits, door: Door) => {
-  return allResultSet
-    .values()
-    .find((r) => r.from.room === roomBits && r.from.door == door);
-};
-
-const generateWalks = async (
-  roomSize: number,
-  unfound: StringifiedKeySet<UnfoundConnection>
-) => {
-  console.log({
-    resultSet,
-    allResultSet,
-    allConnections,
-    unfound,
-  });
-
-  let walks: string[] = [];
-
-  for (const unfoundConn of unfound
-    .values()
-    .filter((conn) => conn.type === "missing")) {
-    let paths: [RoomBits, Door[]][] = [[0, []]];
-    let found = false;
-    while (paths.length > 0 && !found) {
-      const [lastRoom, path] = paths.shift()!;
-
-      if (lastRoom === unfoundConn.fromBits) {
-        walks.push(path.concat(unfoundConn.door).join(""));
-        console.log("found", unfoundConn);
-        found = true;
-        break;
-      }
-
-      const allDoors = range(0, 5);
-      for (const door of allDoors) {
-        if (hasConnection(lastRoom, door)) {
-          const toRoom = getConnection(lastRoom, door)!.toBits;
-          paths.push([toRoom, path.concat(door)]);
-        }
-      }
-    }
-  }
-
-  console.log({
-    allConnections,
-    unfound,
-    walks,
-  });
-
-  await exploreWalks(roomSize, walks);
-};
-
-// const maxWalk = roomSize * 18;
-// let walk: Door[] = [];
-// let whereAmIBits = 0;
-// for (let i = 0; i < maxWalk; i++) {
-//   const allDoors = range(0, 5);
-//   if (allDoors.some((d) => !hasConnection(whereAmIBits, d))) {
-//     walk.push(allDoors.findIndex((d) => !hasConnection(whereAmIBits, d)));
-//     break;
-//   } else {
-//     const door = random(0, 5);
-//     walk.push(door);
-//     whereAmIBits = getConnection(whereAmIBits, door)?.toBits!;
-//   }
-// }
-// let randomWalk = range(0, maxWalk - walk.length - 1).map((i) => random(0, 5));
-
-// console.log({
-//   resultSet,
-//   allConnections,
-//   connections,
-//   walk,
-//   totalWalk: walk
-//     .concat(randomWalk)
-//     .map((d) => d.toString())
-//     .join(""),
-// });
-
-// await exploreWalks(roomSize, [
-//   walk
-//     .concat(randomWalk)
-//     .map((d) => d.toString())
-//     .join(""),
-// ]);
-export const initialWalks = async (roomSize: number) => {
-  const maxWalk = roomSize * 18;
-  let uniqueWalks = [];
-  uniqueWalks.push(
-    range(0, maxWalk - 1)
-      .map((i) => random(0, 5))
-      .join("")
-  );
-  await exploreWalks(roomSize, uniqueWalks);
-};
-
-export const exploreWalks = async (roomSize: number, walks: string[]) => {
+export const exploreWalks = async (walks: string[]) => {
   const { error, results: plans } = await explore({
     plans: walks,
   });
 
   const combined: {
-    fromBits: RoomBits;
-    door: RoomBits;
-    toBits: RoomBits;
-  }[] = [];
-  const combinedSet = new Set<string>();
+    fromBits: RoomBit;
+    door: RoomBit;
+    toBits: RoomBit;
+  }[][] = [];
   for (const [planIndex, walkStr] of walks.entries()) {
     const plan = plans[planIndex];
     const walk = walkStr.split("").map(Number) as Door[];
+    let combinedRow: {
+      fromBits: RoomBit;
+      door: RoomBit;
+      toBits: RoomBit;
+    }[] = [];
     for (let i = 0; i < walk.length; i++) {
       const row = {
         fromBits: plan[i],
         door: walk[i],
         toBits: plan[i + 1],
       };
-      if (combinedSet.has(JSON.stringify(row))) {
-        continue;
+      combinedRow.push(row);
+      if (i === 0) {
+        startingRoomDefiningConns.push(row);
       }
-      combinedSet.add(JSON.stringify(row));
-      combined.push(row);
+    }
+    combined.push(combinedRow);
+  }
+
+  allCombined.push(...combined);
+  return combined;
+};
+
+type RoomObj = {
+  room: Room;
+  bits: RoomBit;
+  isRoomBitUnique: boolean;
+  isStartingRoom: boolean;
+  walkBits: BitConnection[];
+  definingConnections: BitConnection[];
+};
+const rooms: RoomObj[] = [];
+
+const calcrooms = async (roomSize: number) => {
+  const maxWalk = roomSize * 18;
+
+  let count = 0;
+
+  const definingConnections: {
+    fromBits: RoomBit;
+    door: Door;
+    alts: {
+      walk: BitConnection[];
+      toBits: RoomBit;
+    }[];
+  }[] = [];
+
+  while (count < 10) {
+    let uniqueWalks = [];
+
+    uniqueWalks.push(
+      range(0, maxWalk - 1)
+        .map(() => random(0, 5))
+        .join("")
+    );
+    const combined = await exploreWalks(uniqueWalks);
+    for (let walkI = 0; walkI < combined[0].length; walkI++) {
+      const walk = combined[0].slice(0, walkI);
+      const nextConnection = combined[0][walkI];
+
+      const currentDefiningConn = definingConnections.find(
+        (d) =>
+          d.fromBits === nextConnection.fromBits &&
+          d.door === nextConnection.door
+      );
+      if (!currentDefiningConn) {
+        definingConnections.push({
+          fromBits: nextConnection.fromBits,
+          door: nextConnection.door,
+          alts: [
+            {
+              walk,
+              toBits: nextConnection.toBits,
+            },
+          ],
+        });
+      } else {
+        const foundExistingConnection = currentDefiningConn.alts.find(
+          (a) => a.toBits === nextConnection.toBits
+        );
+        if (foundExistingConnection) {
+          if (foundExistingConnection.walk.length > walk.length) {
+            foundExistingConnection.walk = walk;
+          }
+        } else {
+          currentDefiningConn.alts.push({
+            walk,
+            toBits: nextConnection.toBits,
+          });
+        }
+      }
+    }
+
+    definingConnections.sort((a, b) => b.alts.length - a.alts.length);
+    let roomCount = 0;
+    for (const bits of bitsRange()) {
+      roomCount +=
+        definingConnections.find((d) => d.fromBits === bits)?.alts.length ?? 0;
+    }
+    if (roomCount > roomSize) {
+      console.log(JSON.stringify(definingConnections, null, 2));
+      throw new Error("too many defining connection rooms");
+    }
+    if (roomCount === roomSize) {
+      break;
+    }
+
+    console.log(
+      JSON.stringify(
+        definingConnections.map((d) => ({
+          ...d,
+          alts: d.alts.map((a) => ({
+            toBits: a.toBits,
+          })),
+        })),
+        null,
+        2
+      )
+    );
+
+    count++;
+    console.log("looping to find more dup connections", count);
+    process.exit(0);
+  }
+
+  console.log(
+    JSON.stringify(
+      definingConnections.map((d) => ({
+        ...d,
+        alts: d.alts.map((a) => ({
+          toBits: a.toBits,
+        })),
+      })),
+      null,
+      2
+    )
+  );
+
+  let roomIndex = 0;
+  for (const bits of bitsRange()) {
+    const d = definingConnections.find((d) => d.fromBits === bits)!;
+    for (const alt of d.alts) {
+      const definingConn = {
+        fromBits: d.fromBits,
+        door: d.door,
+        toBits: alt.toBits,
+      };
+      rooms.push({
+        room: roomIndex++,
+        bits: bits,
+        isRoomBitUnique: d.alts.length === 1,
+        walkBits: alt.walk,
+        isStartingRoom: startingRoomDefiningConns.some((conn) =>
+          deepEquals(definingConn, conn)
+        ),
+        definingConnections: [definingConn],
+      });
     }
   }
 
-  console.log("combined", JSON.stringify(combined, null, 2));
+  rooms.sort((a, b) => a.walkBits.length - b.walkBits.length);
 
-  for (const conn of combined) {
-    allConnections.add(conn);
+  // simplify paths
+  for (const room of rooms) {
+    const walk = room.walkBits;
+
+    for (let i = walk.length - 1; i > 0; i--) {
+      const currRoom = rooms.find(
+        (r) => r.isRoomBitUnique && r.bits === walk[i].fromBits
+      );
+      if (currRoom && currRoom.walkBits.length < i) {
+        const newWalk = [...currRoom.walkBits].concat(walk.slice(i));
+        console.log("found new walk for room", room.room);
+        room.walkBits = newWalk;
+        break;
+      }
+    }
   }
+
+  rooms.forEach(printRoom);
+
+  process.exit(0);
+};
+
+export const printRoom = (room: RoomObj) => {
+  console.log(
+    `Room ${room.room} Bits:${room.bits} ${
+      room.isRoomBitUnique ? "unique" : "dup"
+    }`
+  );
+  printWalkBits(room.walkBits);
+
+  if (!room.isRoomBitUnique) {
+    console.log("Defining Connection:");
+    printWalkBits(room.definingConnections);
+  }
+
+  console.log();
+};
+
+export const printWalkBits = (walkBits: BitConnection[]) => {
+  let x = [];
+  for (const conn of walkBits) {
+    x.push(`${conn.fromBits}[${conn.door}] -> ${conn.toBits}`);
+  }
+  console.log(x.join("\n"));
+  return x.join(`\n`);
 };
 
 export const main = async () => {
@@ -187,29 +289,37 @@ export const main = async () => {
     fs.readFileSync("problems/problems.json", "utf8")
   );
 
-  const roomSize = roomSizes[problem] as number;
+  roomSize = roomSizes[problem] as number;
 
-  await initialWalks(roomSize);
+  await calcrooms(roomSize);
 
-  while (true) {
-    resultSet = new StringifiedKeySet<CompleteConnection>();
-    allResultSet = new StringifiedKeySet<CompleteConnection>();
-    connections = new StringifiedKeySet<PartialConnection>();
-    for (const conn of allConnections.values()) {
-      connections.add(conn);
-    }
+  await completeAfterFindingAllConnections();
+};
 
-    calc(roomSize, false);
-    let unfound = calc(roomSize, true);
+const completeAfterFindingAllConnections = async () => {
+  resultSet = new StringifiedKeySet<CompleteConnection>();
+  allResultSet = new StringifiedKeySet<CompleteConnection>();
+  connections = new StringifiedKeySet<PartialConnection>();
+  for (const conn of allConnections.values()) {
+    connections.add(conn);
+  }
 
-    if (unfound.size() === 0) {
-      console.log("unfound is zero");
-      break;
-    } else {
-      // console.log("unfound", unfound);
-    }
+  calc(false);
+  let unfound = calc(true);
 
-    await generateWalks(roomSize, unfound);
+  if (unfound.size() === 0) {
+    console.log("unfound is zero");
+  } else {
+    // console.log("unfound", unfound);
+    console.log(
+      "couldn't finish calculation, not enough connections",
+      JSON.stringify(allConnections.values(), null, 2)
+    );
+    console.log(
+      "couldn't finish calculation, not enough connections",
+      JSON.stringify(unfound.values(), null, 2)
+    );
+    return;
   }
 
   console.log({
@@ -217,10 +327,12 @@ export const main = async () => {
     allResultSet,
     allConnections,
   });
-
+  rooms.sort((a, b) => a.room - b.room);
   const map = {
-    rooms: range(0, roomSize - 1),
-    startingRoom: 0,
+    rooms: rooms.map((r) => r.bits),
+    startingRoom:
+      rooms.find((r) => r.isStartingRoom)?.room ??
+      throwError("no starting room"),
     connections: resultSet.values(),
   };
 
@@ -229,118 +341,105 @@ export const main = async () => {
   });
 };
 
-const calc = (roomSize: number, doLoops: boolean) => {
+const calc = (doLoops: boolean) => {
   let unfound = new StringifiedKeySet<UnfoundConnection>();
-  for (const fromBits of range(0, roomSize - 1)) {
-    for (const door of range(0, 5)) {
+  for (const from of roomsRange() as Room[]) {
+    for (const door of doorsRange()) {
       if (
         allResultSet
           .values()
-          .some((r) => r.from.room === fromBits && r.from.door === door)
+          .some((r) => r.from.room === from && r.from.door === door)
       ) {
         continue;
       }
 
       const fromConn = connections
         .values()
-        .find((conn) => conn.fromBits === fromBits && conn.door === door);
+        .find((conn) => conn.from === from && conn.door === door);
 
       if (!fromConn) {
         unfound.add({
           type: "missing",
-          fromBits,
+          from: from,
           door,
         });
       } else {
-        if (fromConn.fromBits === fromConn.toBits && !doLoops) {
+        if (fromConn.from === fromConn.to && !doLoops) {
           continue;
-        }
-        let toConn = connections
-          .values()
-          .find(
-            (conn) =>
-              conn.fromBits === fromConn.toBits &&
-              conn.toBits === fromConn.fromBits
-          );
-
-        if (!toConn) {
-          unfound.add({
-            type: "unmatched",
-            fromBits: fromConn.fromBits,
-            door: fromConn.door,
-          });
-        } else {
+        } else if (fromConn.to === fromConn.from) {
           connections.delete(fromConn);
-          connections.delete(toConn);
           resultSet.add({
             from: {
-              room: fromConn.fromBits,
+              room: fromConn.from,
               door: fromConn.door,
             },
             to: {
-              room: toConn.fromBits,
-              door: toConn.door,
+              room: fromConn.from,
+              door: fromConn.door,
             },
           });
           allResultSet.add({
             from: {
-              room: fromConn.fromBits,
+              room: fromConn.from,
               door: fromConn.door,
             },
             to: {
-              room: toConn.fromBits,
-              door: toConn.door,
-            },
-          });
-          allResultSet.add({
-            from: {
-              room: toConn.fromBits,
-              door: toConn.door,
-            },
-            to: {
-              room: fromConn.fromBits,
+              room: fromConn.from,
               door: fromConn.door,
             },
           });
+        } else {
+          let toConn = connections
+            .values()
+            .find(
+              (conn) => conn.from === fromConn.to && conn.to === fromConn.from
+            );
+
+          if (!toConn) {
+            unfound.add({
+              type: "unmatched",
+              from: fromConn.from,
+              door: fromConn.door,
+            });
+          } else {
+            connections.delete(fromConn);
+            connections.delete(toConn);
+            resultSet.add({
+              from: {
+                room: fromConn.from,
+                door: fromConn.door,
+              },
+              to: {
+                room: toConn.from,
+                door: toConn.door,
+              },
+            });
+            allResultSet.add({
+              from: {
+                room: fromConn.from,
+                door: fromConn.door,
+              },
+              to: {
+                room: toConn.from,
+                door: toConn.door,
+              },
+            });
+            allResultSet.add({
+              from: {
+                room: toConn.from,
+                door: toConn.door,
+              },
+              to: {
+                room: fromConn.from,
+                door: fromConn.door,
+              },
+            });
+          }
         }
       }
     }
   }
   return unfound;
-};
-
-const deepEquals = (a: any, b: any): boolean => {
-  if (a === b) return true;
-  if (a == null || b == null) return false;
-  if (typeof a !== typeof b) return false;
-
-  if (Array.isArray(a) && Array.isArray(b)) {
-    if (a.length !== b.length) return false;
-    for (let i = 0; i < a.length; i++) {
-      if (!deepEquals(a[i], b[i])) return false;
-    }
-    return true;
-  }
-
-  if (typeof a === "object" && typeof b === "object") {
-    const aKeys = Object.keys(a);
-    const bKeys = Object.keys(b);
-    if (aKeys.length !== bKeys.length) return false;
-    for (const key of aKeys) {
-      if (!b.hasOwnProperty(key)) return false;
-      if (!deepEquals(a[key], b[key])) return false;
-    }
-    return true;
-  }
-
-  return false;
-};
-
-const range = (start: number, stop: number, step: number = 1): number[] => {
-  return Array.from(
-    { length: (stop - start) / step + 1 },
-    (_, index) => start + index * step
-  );
 };
 
 main();

@@ -1,5 +1,6 @@
 import { SERVER_URL } from "./const";
 import { ID } from "./env";
+import { Door, RoomBit } from "./types";
 
 export const register = async ({
   name,
@@ -35,6 +36,41 @@ export const select = async ({ problem }: { problem: string }) => {
   return response.json();
 };
 
+let myCount = 0;
+
+export const exploreWalks = async (walks: string[]) => {
+  console.log("exploreWalks", walks);
+  const { error, results: plans } = await explore({
+    plans: walks,
+  });
+
+  const combined: {
+    fromBits: RoomBit;
+    door: RoomBit;
+    toBits: RoomBit;
+  }[][] = [];
+  for (const [planIndex, walkStr] of walks.entries()) {
+    const plan = plans[planIndex];
+    const walk = walkStr.split("").map(Number) as Door[];
+    let combinedRow: {
+      fromBits: RoomBit;
+      door: RoomBit;
+      toBits: RoomBit;
+    }[] = [];
+    for (let i = 0; i < walk.length; i++) {
+      const row = {
+        fromBits: plan[i],
+        door: walk[i],
+        toBits: plan[i + 1],
+      };
+      combinedRow.push(row);
+    }
+    combined.push(combinedRow);
+  }
+
+  return combined;
+};
+
 export const explore = async ({ plans }: { plans: string[] }) => {
   const response = await fetch(`${SERVER_URL}/explore`, {
     method: "POST",
@@ -45,7 +81,8 @@ export const explore = async ({ plans }: { plans: string[] }) => {
     throw new Error(response.statusText);
   }
   const json = await response.json();
-  console.log(json);
+  myCount += 1 + plans.length;
+  console.log("query", myCount, json.queryCount);
   return json as Promise<{
     error: string | null;
     results: number[][];
@@ -70,7 +107,7 @@ export const guess = async ({
     }[];
   };
 }) => {
-  console.log("map", map);
+  console.log("map", JSON.stringify(map, null, 2));
   const response = await fetch(`${SERVER_URL}/guess`, {
     method: "POST",
     body: JSON.stringify({ id: ID, map }),
