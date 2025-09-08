@@ -1,6 +1,6 @@
 import { SERVER_URL } from "./const";
 import { ID } from "./env";
-import { Door, RoomBit } from "./types";
+import { BitConnection, Door, RoomBit } from "./types";
 
 export const register = async ({
   name,
@@ -38,13 +38,34 @@ export const select = async ({ problem }: { problem: string }) => {
 
 let myCount = 0;
 
+export type BitCombination = BitConnection[];
+
+let combinationHistory: BitCombination[] = [];
+
+export const getCombinationHistory = () => {
+  return combinationHistory;
+};
+
+const removeBrackets = (walk: string) => {
+  let res = "";
+  for (let i = 0; i < walk.length; i++) {
+    if (walk[i] === "[") {
+      i += 2;
+    }
+    if (walk[i] !== "]") {
+      res += walk[i];
+    }
+  }
+  return res;
+};
+
 export const exploreWalks = async (walks: string[]) => {
-  console.log("exploreWalks", walks);
+  console.log("exploreWalks", JSON.stringify(walks, null, 2));
   const { error, results: plans } = await explore({
     plans: walks,
   });
 
-  console.log(JSON.stringify(plans, null, 2));
+  // console.log(JSON.stringify(plans, null, 2));
 
   const combined: {
     fromBits: RoomBit;
@@ -53,7 +74,8 @@ export const exploreWalks = async (walks: string[]) => {
   }[][] = [];
   for (const [planIndex, walkStr] of walks.entries()) {
     const plan = plans[planIndex];
-    const walk = walkStr.split("").map(Number) as Door[];
+
+    const walk = removeBrackets(walkStr).split("").map(Number) as Door[];
     let combinedRow: {
       fromBits: RoomBit;
       door: RoomBit;
@@ -70,6 +92,7 @@ export const exploreWalks = async (walks: string[]) => {
     combined.push(combinedRow);
   }
 
+  combinationHistory.push(...combined);
   return combined;
 };
 
@@ -80,12 +103,13 @@ export const explore = async ({ plans }: { plans: string[] }) => {
   });
 
   if (!response.ok) {
+    console.error(response.statusText, await response.text());
     throw new Error(response.statusText);
   }
   const json = await response.json();
   myCount += 1 + plans.length;
   console.log("query", myCount, json.queryCount);
-  console.log(JSON.stringify(json, null, 2));
+  // console.log(JSON.stringify(json, null, 2));
   return json as Promise<{
     error: string | null;
     results: number[][];

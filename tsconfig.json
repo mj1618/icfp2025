@@ -12,7 +12,7 @@
     "skipLibCheck": true,
     "allowSyntheticDefaultImports": true,
     "esModuleInterop": true,
-    "implicitAny": false,
+    "noImplicitAny": false,
 
     /* These compiler options are required by Convex */
     "target": "ESNext",

@@ -199,6 +199,74 @@ export const generateConnections = (
   return connections;
 };
 
+const repeat = <T>(obj: T, n: number) => {
+  return Array.from({ length: n }, () => obj);
+};
+
+const connectRoomsToPostUniqueWalk = async (rs: {
+  responses: BitConnection[][];
+  uniqueWalks: BitConnection[][];
+  base6: string[];
+}) => {
+  const uniqueWalkLinks: {
+    from: number;
+    to: number;
+  }[] = [];
+
+  const nTries = 4; //rs.uniqueWalks.length;
+
+  let walks: string[] = [];
+  for (let i = 0; i < nTries; i++) {
+    const walk =
+      rs.uniqueWalks[i].map((w) => w.door).join("") +
+      repeat(rs.base6.join(""), 1000).join("");
+    console.log("walk", walk);
+    walks.push(walk.slice(0, roomSize * 18));
+  }
+  const combs = await exploreWalks(walks);
+
+  for (let i = 0; i < rs.uniqueWalks.length; i++) {
+    if (uniqueWalkLinks.length === roomSize) {
+      console.log("finished early!", uniqueWalkLinks, i);
+      process.exit(0);
+    }
+
+    const walk = walks[i];
+    const initialWalk = rs.uniqueWalks[i];
+
+    let comb = combs[i].slice(initialWalk.length);
+
+    while (comb.length > 2 * rs.base6.length) {
+      const currRoom = rs.responses.findIndex(
+        (r) =>
+          r[0].fromBits === comb[0].fromBits &&
+          walksAlign(comb.slice(0, rs.base6.length), r)
+      );
+      comb = comb.slice(rs.base6.length);
+      const nextRoom = rs.responses.findIndex(
+        (r) =>
+          r[0].fromBits === comb[0].fromBits &&
+          walksAlign(comb.slice(0, rs.base6.length), r)
+      );
+      if (currRoom === -1 || nextRoom === -1) {
+        console.log("couldn't find next room", {
+          walk,
+        });
+        throw new Error("couldn't find next room");
+      }
+      const candidate = {
+        from: currRoom,
+        to: nextRoom,
+      };
+      if (!uniqueWalkLinks.some((link) => deepEquals(link, candidate))) {
+        uniqueWalkLinks.push(candidate);
+      }
+    }
+  }
+
+  return uniqueWalkLinks;
+};
+
 export const main = async () => {
   const problem = process.argv[2];
   await select({ problem });

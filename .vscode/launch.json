@@ -6,7 +6,7 @@
       "request": "launch",
       "name": "Debug TS-Node",
       "runtimeArgs": ["-r", "ts-node/register", "--loader", "ts-node/esm", "--experimental-specifier-resolution=node"],
-      "args": ["${workspaceFolder}/src/commands/brute.ts", "probatio"], // Adjust to your entry point
+      "args": ["${workspaceFolder}/src/commands/brute-4-optimised.ts", "probatio"], // Adjust to your entry point
       "cwd": "${workspaceFolder}",
       "protocol": "inspector",
       "console": "integratedTerminal",

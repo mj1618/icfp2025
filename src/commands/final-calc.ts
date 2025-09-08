@@ -12,7 +12,7 @@ let allResultSet = new StringifiedKeySet<CompleteConnection>();
 let connections = new StringifiedKeySet<PartialConnection>();
 let allConnections = new StringifiedKeySet<PartialConnection>();
 
-export const completeAfterFindingAllConnections = async (
+export const testCalc = (
   conns: PartialConnection[],
   roomSize: number,
   startingRoom: number,
@@ -20,6 +20,9 @@ export const completeAfterFindingAllConnections = async (
 ) => {
   resultSet = new StringifiedKeySet<CompleteConnection>();
   allResultSet = new StringifiedKeySet<CompleteConnection>();
+
+  connections = new StringifiedKeySet<PartialConnection>();
+  allConnections = new StringifiedKeySet<PartialConnection>();
 
   for (const conn of conns) {
     connections.add(conn);
@@ -31,7 +34,7 @@ export const completeAfterFindingAllConnections = async (
   if (unfound.size() === 0) {
     console.log("unfound is zero");
   } else {
-    // console.log("unfound", unfound);
+    console.log("unfound", unfound);
     console.log(
       "couldn't finish calculation, not enough connections",
       JSON.stringify(allConnections.values(), null, 2)
@@ -40,7 +43,42 @@ export const completeAfterFindingAllConnections = async (
       "couldn't finish calculation, not enough connections",
       JSON.stringify(unfound.values(), null, 2)
     );
-    return;
+    return false;
+  }
+  return true;
+};
+export const completeAfterFindingAllConnections = async (
+  conns: PartialConnection[],
+  roomSize: number,
+  startingRoom: number,
+  roomsBits: number[]
+) => {
+  resultSet = new StringifiedKeySet<CompleteConnection>();
+  allResultSet = new StringifiedKeySet<CompleteConnection>();
+
+  connections = new StringifiedKeySet<PartialConnection>();
+  allConnections = new StringifiedKeySet<PartialConnection>();
+
+  for (const conn of conns) {
+    connections.add(conn);
+  }
+
+  calc(false, roomSize);
+  let unfound = calc(true, roomSize);
+
+  if (unfound.size() === 0) {
+    console.log("unfound is zero");
+  } else {
+    console.log("unfound", unfound);
+    console.log(
+      "couldn't finish calculation, not enough connections",
+      JSON.stringify(allConnections.values(), null, 2)
+    );
+    console.log(
+      "couldn't finish calculation, not enough connections",
+      JSON.stringify(unfound.values(), null, 2)
+    );
+    return false;
   }
 
   console.log({
@@ -55,9 +93,11 @@ export const completeAfterFindingAllConnections = async (
     connections: resultSet.values(),
   };
 
-  await guess({
+  const res = await guess({
     map,
   });
+
+  return res.correct;
 };
 
 const calc = (doLoops: boolean, roomSize: number) => {
